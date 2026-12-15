@@ -37,8 +37,8 @@ guide for the area you are working in instead of duplicating it here:
   the Docker harness setup.
 - **Paper landing page** — [`site/README.md`](site/README.md). Astro project
   built with `npm run dev` / `npm run build` from `site/`; deployed to
-  GitHub Pages (https://flare.henryrobbins.com/) on pushes to the `site`
-  branch by `.github/workflows/deploy-site.yml`. Content lives in
+  GitHub Pages (https://flare.henryrobbins.com/) on pushes to `main` that
+  touch `site/` by `.github/workflows/deploy-site.yml`. Content lives in
   [`site/src/paper.mdx`](site/src/paper.mdx).
 
 ## Experiment code (`src/`)

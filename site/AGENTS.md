@@ -5,7 +5,7 @@ with optional React "islands," Tailwind CSS v4, KaTeX math, and a small
 PDF→image pipeline. It renders a single-page research project site from
 [`src/paper.mdx`](src/paper.mdx) using [`src/pages/index.astro`](src/pages/index.astro)
 as the layout and a curated set of components. Deployed to GitHub Pages
-(https://flare.henryrobbins.com/) on pushes to the `site` branch by
+(https://flare.henryrobbins.com/) on pushes to `main` that touch `site/` by
 [`.github/workflows/deploy-site.yml`](../.github/workflows/deploy-site.yml).
 
 The site is based on Roman Hauksson's [Academic project page

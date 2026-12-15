@@ -1,7 +1,7 @@
 # FLARE site
 
 Astro 5 + MDX landing page for the FLARE paper, deployed to GitHub Pages
-at https://flare.henryrobbins.com/ on pushes to the `site` branch.
+at https://flare.henryrobbins.com/ on pushes to `main` that touch `site/`.
 Content lives in [`src/paper.mdx`](src/paper.mdx).
 
 ```bash
